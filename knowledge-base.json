@@ -1,142 +1,359 @@
 [
   {
     "id": 1,
-    "question": "有一些三年前购买的6000三年的今年陆续到期，续约政策我想再确认下",
-    "answer": "可以正常续约",
-    "category": "三年续约",
-    "freq": 1
+    "question": "会员在官网买算kol的业绩嘛",
+    "answer": "您好，会员在官网购买的话，目前是不算KOL渠道业绩的哦，业绩核算都是以系统数据为准的，还请您理解~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 2,
-    "question": "自助续约时会显示有6000三年，可以选这个续约吗",
-    "answer": "之前买过6000三年的，续约的时候如果后台看不到，可以反馈过来，帮你处理",
-    "category": "续约政策",
-    "freq": 3
+    "question": "6月份的单子核好没",
+    "answer": "您好，账单相关的流程大致是这样的：月初进行账单核对，月中安排开票和打印，每月25号前后安排打款。具体时间可能会根据财务实际处理进度略有调整，还请您耐心等待~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 3,
-    "question": "超级会员还有吗",
-    "answer": "超级会员已经不对外售卖了，且后续也会陆续迁移到新的会员版本上",
-    "category": "超级会员",
-    "freq": 1
+    "question": "账单好了吗",
+    "answer": "您好，账单相关的流程大致是这样的：月初进行账单核对，月中安排开票和打印，每月25号前后安排打款。具体时间可能会根据财务实际处理进度略有调整，还请您耐心等待~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 4,
-    "question": "个人会员兑换码还有没有",
-    "answer": "兑换码已经陆续下架了",
-    "category": "兑换码",
+    "question": "你好，咱们某某月份返佣是不是还没有发？",
+    "answer": "您好，关于返佣发放的问题，目前财务还在处理中，打款可能还需要几天时间。具体到账时间请以财务实际处理进度为准，还请您耐心等待一下~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
     "freq": 0
   },
   {
     "id": 5,
-    "question": "能不能升级为团队设计版（企业版）",
-    "answer": "如果你要升级需要联系商务部门，这里只是负责个人版",
-    "category": "升级企业版/升级团队版",
-    "freq": 1
+    "question": "你好，咱们个人会员绩效考核任务是多少？",
+    "answer": "您好，绩效考核任务这个是企业版相关的哦，我们个人版暂时没有这方面的安排，具体还请以官方政策为准~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 6,
-    "question": "退款",
-    "answer": "您好，目前内部流程有调整，退款统一需要麻烦客户在人工客服渠道申请办理哦",
-    "category": "退款",
-    "freq": 1
+    "question": "激励政策还有吗",
+    "answer": "您好，个人版目前是没有额外激励政策了哦，只有基础的30%提点。后续政策如有调整我们会及时同步的~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 7,
-    "question": "不同账号核豆有差异",
-    "answer": "不同账号id下价格不同和核豆数量不同是商管决定，无修改权限。",
-    "category": "核豆",
-    "freq": 1
+    "question": "我这边想了解下咱们版本权益和提成政策",
+    "answer": "您好，目前售卖的是个人版会员，提成为30%哦。具体提成政策如有调整，我们会第一时间同步给大家的~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 8,
-    "question": "有没有无限卡，365天无限使用",
-    "answer": "个人版一直都是按时长计费的，无无限卡",
-    "category": "无限卡",
-    "freq": 1
+    "question": "不是kol有提成吗",
+    "answer": "您好，查询到您之前的KOL审核没有通过哦，所以暂时是没有提成的。如果后续有重新申请的渠道，我们会及时通知您的~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 9,
-    "question": "之前的负责人去哪里了",
-    "answer": "未来分工更明确了：我们这边负责处理酷家乐个人会员的问题，您之前对接的商务部门，他们负责处理企业版的问题",
-    "category": "对接分工",
+    "question": "上个月的账单",
+    "answer": "您好，账单会在月初由财务核对完成后发给您哦，具体时间可能会根据财务实际处理进度略有调整，还请您耐心等待~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
     "freq": 0
   },
   {
     "id": 10,
-    "question": "个人版是可以销售哪些版本呢",
-    "answer": "只能销售个人专业会员",
-    "category": "销售版本",
-    "freq": 1
+    "question": "1500的学员专业算业绩么",
+    "answer": "您好，业绩核算目前都是以系统判定为准的哦，具体1500的学员专业算不算业绩，要看系统后期的核算结果，还请您理解~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 11,
-    "question": "个人版提点是多少",
-    "answer": "个人版基础提成是30%，无季度提成",
-    "category": "提成返佣",
-    "freq": 1
+    "question": "兄弟，返点还没安排嘛",
+    "answer": "您好，每月大致25日左右完成打款哦，具体到账时间可能会根据财务处理进度略有调整，还请您耐心等待~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 12,
-    "question": "退款还需要等多久，期间会不会扣款",
-    "answer": "以客户口径为准",
-    "category": "退款",
-    "freq": 1
+    "question": "兄弟还没打款吗",
+    "answer": "您好，每月大致25日左右完成打款哦，具体到账时间可能会根据财务处理进度略有调整，还请您耐心等待~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 13,
-    "question": "个人会员还有试用吗",
-    "answer": "现在没有试用帐号了，可以让用户大胆的买，酷家乐有完善的售后服务体系",
-    "category": "试用",
-    "freq": 1
+    "question": "季度返点呢，",
+    "answer": "您好，酷家乐个人会员不隶属于商务部门，目前仅有基础返点哦，季度返点暂时是没有的。后续政策如有调整，我们会及时同步给大家的~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 14,
-    "question": "学生卡为什么扫码扫不出来",
-    "answer": "学生专享5折会员仅限在酷家乐官方渠道(如官网会员中心)购买，KOL分销渠道不支持叠加学生折扣。",
-    "category": "学生卡/学生优惠/学生折扣",
-    "freq": 2
+    "question": "现在返点还是按照之前40%的嘛",
+    "answer": "您好，现在返点统一是30%哦，具体政策如有调整我们会第一时间通知大家的~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 15,
-    "question": "6000三年的个人专业会员可以提成吗",
-    "answer": "可以，只要是扫您的码出现的即可。",
-    "category": "三年提成",
-    "freq": 1
+    "question": "打款时间是什么样的",
+    "answer": "您好，打款流程大致是这样的：月初进行账单核对，月中安排开票和打印，每月25号前后安排打款。具体时间可能会根据财务实际处理进度略有调整，还请您留意~",
+    "category": "1. 佣金结算与政策考核 (Commission & Policies)",
+    "freq": 0
   },
   {
     "id": 16,
-    "question": "我们开通的企业账号忘记了",
-    "answer": "企业版您需要联系之前的商务同事",
-    "category": "企业账号",
-    "freq": 1
+    "question": "客户退款是从哪里申请退款？",
+    "answer": "您好，退款事宜统一需要麻烦客户通过人工客服渠道申请办理哦，我们这边没有直接操作退款的权限。您可以让客户通过这个链接联系在线客服处理：https://qiyukf.com/client?k=f59015259c514b14dd043b2bb58a397a&u=&d=183.137.0.27&uuid=9vdt1r6wlfllruqtsbdu&gid=3775610&sid=0&qtype=0&welcomeTemplateId=0&dvctimer=0&robotShuntSwitch=1&hc=0&robotId=0&pageId=1776929476877aks5Qs1AfN&shuntId=0&ctm=LS0xNzc2OTI5NDkxNzg5&wxwId=&language=&isShowBack=0&shortcutTemplateId=&t=%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590%25E5%25AE%25A2%25E6%2588%25B7%25E6%259C%258D%25E5%258A%25A1_%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590&gs.nav.type=auto-global ，具体处理结果以客服口径为准。",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
   },
   {
     "id": 17,
-    "question": "为什么3年6000续费不了",
-    "answer": "海报是由系统算法自动识别的，以系统扫描结果为准，能扫出来就默认具备，扫不出来就暂不符合条件，这边人工也没办法进行调整哦。",
-    "category": "三年续约不了",
-    "freq": 1
+    "question": "你好，我有个客户个人专业会员买错了账号，怎么办？",
+    "answer": "您好，账号买错的情况，退款事宜统一需要麻烦客户通过人工客服渠道申请办理哦，我们这边没有直接操作退款的权限。您可以让客户通过这个链接联系在线客服处理：https://qiyukf.com/client?k=f59015259c514b14dd043b2bb58a397a&u=&d=183.137.0.27&uuid=9vdt1r6wlfllruqtsbdu&gid=3775610&sid=0&qtype=0&welcomeTemplateId=0&dvctimer=0&robotShuntSwitch=1&hc=0&robotId=0&pageId=1776929476877aks5Qs1AfN&shuntId=0&ctm=LS0xNzc2OTI5NDkxNzg5&wxwId=&language=&isShowBack=0&shortcutTemplateId=&t=%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590%25E5%25AE%25A2%25E6%2588%25B7%25E6%259C%258D%25E5%258A%25A1_%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590&gs.nav.type=auto-global ，具体处理结果以客服口径为准。",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
   },
   {
     "id": 18,
-    "question": "个人返佣怎么操作 我需要提供什么资料",
-    "answer": "返佣需要提供发票和盖章。我们后台会有记录，每个月20号左右打上个月的款",
-    "category": "返佣流程/返佣资料",
-    "freq": 1
+    "question": "这个退款效率有点太低了，对于这种线上支付的",
+    "answer": "您好，退款相关事宜都是由客服团队统一操作处理的，具体处理时效和流程还请以客服口径为准哦，我们这边没有直接操作的权限，给您带来不便非常抱歉~",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
   },
   {
     "id": 19,
-    "question": "个人版有没有无限卡",
-    "answer": "酷家乐个人版的实时渲染功能目前不以\"年付无限卡\"形式直接包含，而是采用按量计费（核豆）模式",
-    "category": "无限卡",
-    "freq": 2
+    "question": "有个客户购买3000的个人专业会员账号登录错了，已经购买了，怎样能更换到他想要续费的账号上呢",
+    "answer": "您好，账号登录错了的情况，退款事宜统一需要麻烦客户通过人工客服渠道申请办理哦，我们这边没有直接操作退款的权限。您可以让客户通过这个链接联系在线客服处理：https://qiyukf.com/client?k=f59015259c514b14dd043b2bb58a397a&u=&d=183.137.0.27&uuid=9vdt1r6wlfllruqtsbdu&gid=3775610&sid=0&qtype=0&welcomeTemplateId=0&dvctimer=0&robotShuntSwitch=1&hc=0&robotId=0&pageId=1776929476877aks5Qs1AfN&shuntId=0&ctm=LS0xNzc2OTI5NDkxNzg5&wxwId=&language=&isShowBack=0&shortcutTemplateId=&t=%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590%25E5%25AE%25A2%25E6%2588%25B7%25E6%259C%258D%25E5%258A%25A1_%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590&gs.nav.type=auto-global ，具体处理结果以客服口径为准。",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
   },
   {
     "id": 20,
-    "question": "现在可以销售哪些会员",
-    "answer": "现在只能销售个人专业会员哦",
-    "category": "会员类型",
-    "freq": 1
+    "question": "你好，我这边有这个会员，他账号充错了。现在应该怎么处理？还是不跟之前一样，先充一个进去，然后出示两个付款记录来去退款",
+    "answer": "您好，账号充错的情况，退款事宜统一需要麻烦客户通过人工客服渠道申请办理哦，我们这边没有直接操作退款的权限。您可以让客户通过这个链接联系在线客服处理：https://qiyukf.com/client?k=f59015259c514b14dd043b2bb58a397a&u=&d=183.137.0.27&uuid=9vdt1r6wlfllruqtsbdu&gid=3775610&sid=0&qtype=0&welcomeTemplateId=0&dvctimer=0&robotShuntSwitch=1&hc=0&robotId=0&pageId=1776929476877aks5Qs1AfN&shuntId=0&ctm=LS0xNzc2OTI5NDkxNzg5&wxwId=&language=&isShowBack=0&shortcutTemplateId=&t=%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590%25E5%25AE%25A2%25E6%2588%25B7%25E6%259C%258D%25E5%258A%25A1_%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590&gs.nav.type=auto-global ，具体处理结果以客服口径为准。",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
+  },
+  {
+    "id": 21,
+    "question": "这个客户想基础升级专业会员，怎么抵扣不了",
+    "answer": "您好，官网渠道和KOL渠道的升级算法是不一样的哦，关于抵扣的问题，建议您可以让客户联系在线客服咨询协商解决，具体以客服处理结果为准~",
+    "category": "2. 售后处理与订单更正 (After-Sales & Corrections)",
+    "freq": 0
+  },
+  {
+    "id": 22,
+    "question": "这个是不是就是无限卡，365天无限使用，",
+    "answer": "您好，目前我们这边是没有无限卡这个版本的哦，在售的会员版本还请以官方页面展示的为准~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 23,
+    "question": "现在不是有那个年卡499么，这个什么时候我们可以分销了通知我们下吧",
+    "answer": "您好，关于年卡499分销的消息，目前暂时没有收到相关通知哦。后续如果有相关安排，我们会及时同步给大家的，请您留意通知~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 24,
+    "question": "这个超级会员是?",
+    "answer": "您好，我们现在主推的是专业会员版本哦，超级会员正在陆续停止服务，后续也会逐步迁移到新的会员版本上。具体迁移安排还请以官方通知为准~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 25,
+    "question": "超级会员和专业会员功能权限有什么区别有对比列表吗",
+    "answer": "您好，我们现在主推的是专业会员版本哦，超级会员正在陆续停止服务，后续也会逐步迁移到新的会员版本上。关于功能权限对比，建议您可以让客户查看官方会员中心的详细说明，或者咨询在线客服~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 26,
+    "question": "还有个问题，之前超级会员3000，送18000核豆，现在专业会员才送1800，客户找过来问为什么？",
+    "answer": "您好，关于核豆赠送数量的调整，这个是由公司商业管理部门统一制定的政策哦，我们这边也没有修改权限。如果客户有疑问，建议可以让客户联系在线客服咨询，具体以官方口径为准~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 27,
+    "question": "咨询一下，之前不是有个人会员兑换码的，现在还有没有？有个工厂客户设计师比较多，想买点做活动用，看看有没有。",
+    "answer": "您好，兑换码目前是没有了哦，相关产品已经下线了。后续如果有类似活动，我们会及时通知大家的，请您留意~",
+    "category": "3. 会员版本与权益说明 (Membership Versions & Benefits)",
+    "freq": 0
+  },
+  {
+    "id": 28,
+    "question": "我想生成三年的海报选哪个？有两个选项",
+    "answer": "您好，生成三年海报的话建议您两个选项都选上哦，这两个分别对应新老版本，都选上可以确保覆盖到不同客户的使用场景。",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 29,
+    "question": "之前的三年个人专业会员用户，需要续费，帮忙提交给技术，开通下蓝码支付渠道",
+    "answer": "您好，关于开通蓝码支付渠道的需求，建议您可以先把相关信息提交上来，后续我们同事看到后会协助跟进处理的。具体开通时间和结果还请以实际反馈为准哦~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 30,
+    "question": "为什么后台扫出来没有三年续费，他之前买过三年呀",
+    "answer": "您好，后台扫出来没有三年续费选项的情况，建议您先把相关信息提交上来，后续我们同事看到后会协助跟进处理的。具体处理结果还请以实际反馈为准哦~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 31,
+    "question": "三年会员能不能新买呀",
+    "answer": "您好，三年会员目前是不支持新购买的哦，只能针对老用户进行续费，还请您理解~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 32,
+    "question": "你好 客户买三年退一年咱这边可以帮忙操作不？我担心客户都退了",
+    "answer": "您好，我们这边是没有退款操作权限的哦，相关问题需要客户去在线客服渠道反馈处理。您可以让客户通过这个链接联系在线客服：https://qiyukf.com/client?k=f59015259c514b14dd043b2bb58a397a&u=&d=183.137.0.27&uuid=9vdt1r6wlfllruqtsbdu&gid=3775610&sid=0&qtype=0&welcomeTemplateId=0&dvctimer=0&robotShuntSwitch=1&hc=0&robotId=0&pageId=1776929476877aks5Qs1AfN&shuntId=0&ctm=LS0xNzc2OTI5NDkxNzg5&wxwId=&language=&isShowBack=0&shortcutTemplateId=&t=%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590%25E5%25AE%25A2%25E6%2588%25B7%25E6%259C%258D%25E5%258A%25A1_%25E9%2585%25B7%25E5%25AE%25B6%25E4%25B9%2590&gs.nav.type=auto-global ，具体能否办理以及办理流程请以客服答复为准。",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 33,
+    "question": "你好 三年版本是不是开不了？",
+    "answer": "您好，三年版本续费是可以的哦，但新签暂时不支持，还请您理解~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 34,
+    "question": "你好 这个客户之前买的三年卡 现在不显示了 辛苦帮忙给个权限 谢谢啦",
+    "answer": "您好，三年续费不显示的情况，建议您先把相关信息提交上来，后续我们同事看到后会协助跟进处理的。具体处理时间和结果还请以实际反馈为准哦~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 35,
+    "question": "你好客户没有显示三年 是什么原因呢？",
+    "answer": "您好，三年续费不显示的情况，建议您先把相关信息提交上来，后续我们同事看到后会协助跟进处理的。处理后生效可能需要一定时间，还请您耐心等待，具体以实际处理结果为准~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 36,
+    "question": "海报里选了，但是三年6000的价格不显示哦。",
+    "answer": "您好，这个是正常的哦，三年6000的价格只有符合续约条件的客户才会显示的，新用户是看不到的，请您放心~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 37,
+    "question": "我想生成三年的海报选哪个？有两个选项",
+    "answer": "您好，生成三年海报的话建议您两个选项都选上哦，这样可以确保覆盖到不同的使用场景~",
+    "category": "4. “三年会员”专项问题 (3-Year Membership Specifics)",
+    "freq": 0
+  },
+  {
+    "id": 38,
+    "question": "实时渲染KOL分销这个事情总部那有没有提过这个信息呀？我们学员反馈他们在别的地方买企业账号有叠加实时渲染的活动",
+    "answer": "您好，关于实时渲染KOL分销的相关信息，目前我们这边暂时没有收到总部的明确通知哦。如果客户有相关疑问，建议可以让客户联系在线客服咨询协商，具体以官方客服口径为准~",
+    "category": "5. 分销工具与海报操作 (Distribution Tools & Ops)",
+    "freq": 0
+  },
+  {
+    "id": 39,
+    "question": "基础会员和高级会员我们会开售卖端口么",
+    "answer": "您好，基础会员和高级会员的售卖端口目前是不开放了哦，后续主推的是个人专业会员版本。具体产品线安排还请以官方后续通知为准~",
+    "category": "5. 分销工具与海报操作 (Distribution Tools & Ops)",
+    "freq": 0
+  },
+  {
+    "id": 40,
+    "question": "海报会员这里有很多选项",
+    "answer": "您好，海报会员这里的选项，建议专业会员相关的都选上哦，分别对应新老版本，都选上可以确保覆盖不同客户的使用场景~",
+    "category": "5. 分销工具与海报操作 (Distribution Tools & Ops)",
+    "freq": 0
+  },
+  {
+    "id": 41,
+    "question": "会员中心在哪里，怎么做海报",
+    "answer": "您好，关于会员中心和海报制作的问题，建议您可以点击海报教程查看哦，里面有比较详细的制作流程和步骤说明，您可以参考操作。如果还有不清楚的地方，欢迎再跟我们反馈~",
+    "category": "5. 分销工具与海报操作 (Distribution Tools & Ops)",
+    "freq": 0
+  },
+  {
+    "id": 42,
+    "question": "kol自己扫码是没有问题的，但是客户扫不出来",
+    "answer": "您好，客户扫码不显示的情况，建议您先把相关信息提交上来，后续我们的同事看到后会协助跟进处理的。处理进度和结果还请以实际反馈为准，给您带来不便非常抱歉~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 43,
+    "question": "亲们，我们酷家乐怎么开通忘记了，可以帮忙查一下吗",
+    "answer": "您好，关于开通操作的问题，建议您可以点击海报教程查看哦，里面有比较详细的海报制作流程和步骤说明，您可以参考操作。如果还有不清楚的地方，欢迎再跟我们反馈~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 44,
+    "question": "这个客户他是学生卡，然后他扫码了之后不能买",
+    "answer": "您好，学生专享5折会员目前仅限在酷家乐官方渠道（如官网会员中心）购买哦，KOL分销渠道暂时不支持叠加学生折扣，还请您和客户说明一下~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 45,
+    "question": "这是我们之前的演示账号，现在还有演示账号吗",
+    "answer": "您好，个人版目前是没有演示账号的哦，还请您理解~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 46,
+    "question": "亲们，我们开通的酷家乐忘记了，可以帮忙查一下吗",
+    "answer": "您好，请问您遗忘的是企业账号还是个人账号呢？不同账号的查询渠道不太一样哦~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 47,
+    "question": "因为之前对接人跟我说的是如果第一次客户抬头在官方电销名下，在我这边续费扫码也给我不算佣金",
+    "answer": "您好，业绩归属目前都是以系统判定为准的哦，具体能不能算佣金，要看系统后期的核算结果，我们这边也无法提前确定，还请您理解~",
+    "category": "6. 账号状态与系统异常 (Account Login & Exceptions)",
+    "freq": 0
+  },
+  {
+    "id": 48,
+    "question": "顾客是否会因为23年购买的会员激活码在近期激活导致无法续费3年会员呀",
+    "answer": "您好，关于23年购买的会员激活码近期激活的情况，一般来说如果三年卡断约在1年内、且期间没有付费续约过其他版本商品的话，可能会影响3年会员续费资格。不过具体还请以系统实际判定结果为准哦，如有疑问建议您提交信息后由相关同事核实确认。",
+    "category": "7. 其他常规咨询 (Others)",
+    "freq": 0
+  },
+  {
+    "id": 49,
+    "question": "那你们怎么知道这个新签的客户是我的客户",
+    "answer": "您好，每个海报都是和对应的KOL绑定关联的哦，系统会自动识别归属，一般不会出现弄混或遗漏的情况。最终业绩还是以系统核算数据为准的，请您放心~",
+    "category": "7. 其他常规咨询 (Others)",
+    "freq": 0
+  },
+  {
+    "id": 50,
+    "question": "遗忘的是企业版",
+    "answer": "您好，企业版账号的话建议您联系之前对接的商务同事查询哦，我们这边主要负责个人版相关事宜，给您带来不便非常抱歉~",
+    "category": "7. 其他常规咨询 (Others)",
+    "freq": 0
+  },
+  {
+    "id": 51,
+    "question": "你好 请问个人专业号可以用什么什么吗",
+    "answer": "您好，关于会员具体权益的问题，建议您咨询在线客服哦，他们对权益细节会更清楚一些，具体以官方客服口径为准~",
+    "category": "7. 其他常规咨询 (Others)",
+    "freq": 0
   }
 ]
