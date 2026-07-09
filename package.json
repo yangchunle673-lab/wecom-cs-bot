@@ -1,0 +1,14 @@
+{
+  "name": "wecom-cs-bot",
+  "version": "1.0.0",
+  "description": "企业微信智能客服机器人 - 本地测试原型",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@wecom/crypto": "^1.0.1",
+    "adm-zip": "^0.5.18",
+    "express": "^4.21.0",
+    "xml2js": "^0.6.2"
+  }
+}

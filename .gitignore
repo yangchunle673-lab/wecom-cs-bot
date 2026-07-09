@@ -1,0 +1,4 @@
+node_modules/
+archive/
+leads.json
+.env
